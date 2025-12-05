@@ -1,0 +1,76 @@
+*{
+    font-family: 'Poppins', sans-serif;
+}
+:root {
+    --white:#eeeeee;
+    --black:#222831;
+    --gray:#393E46;
+    --blue:#00ADB5;
+}
+
+.login-signup {
+    height: 41.85rem;
+    display: flex;
+}
+
+.login-signup__Hospitals {
+    width: 100%;
+    background-color: var(--white);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.login-signup__Hospitals--heading {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-top: 1rem;
+}
+.login-signup__Hospitals--img img {
+    height: 300px;
+
+}
+.login-signup__Doctors {
+    width: 50%;
+    background-color: var(--black);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.login-signup__Doctors--heading{
+    font-size: 2.5rem;
+    font-weight: 700; 
+    color: var(--white);
+    margin-top: 1rem;
+}
+.login-signup__Doctors--img img{
+    height: 300px;   
+}
+.login-signup__Hospitals--buttons,.login-signup__Doctors--buttons{
+    display: flex;
+    flex-direction: column;
+    height: 190px;
+    justify-content: space-evenly;
+}
+
+.login-signup-button {
+    border: none;
+    color: #00ADB5;
+    padding: 8px 107px;
+    font-size: 1.4rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.login-signup__Doctors--button{
+    background-color: var(--white);
+    text-decoration: none;
+}
+
+.login-signup__Hospitals--button {
+    background-color: var(--black);
+    text-decoration: none;
+}

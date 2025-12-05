@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #EEF4FD;
+        }
+
+        .container {
+            width: 80%;
+            margin: 20px auto;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .section {
+            background-color: #fff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            margin-bottom: 10px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        input[type="text"],
+        input[type="number"],
+        input[type="tel"],
+        input[type="email"],
+        select {
+            width: 100%;
+            padding: 8px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+            font-size: 16px;
+        }
+
+        input[type="date"],
+        input[type="time"] {
+            width: 100%;
+            padding: 8px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+            font-size: 16px;
+        }
+
+        input[type="submit"] {
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1.5rem;
+            width: 100%;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="navbar">
+        <div class="navbar__container">
+            <div class="navbar__container--box1">
+                <div class="navbar__container--box1-brand-name">
+                    <p>EASEMED</p>
+                </div>
+            </div>
+            <div class="navbar__container--box2">
+                <ul class="navbar__container--box2--ul navbar-hidden">
+                    <li class="navbar-display-hidden"> <a href="#">My Appointments</a></li>
+                    <li class="navbar-display-hidden"> <a href="/home.html" target="_blank">Connect us</a></li>
+                    <li class="navbar-display-hidden"> <a href="/login.html"
+                            class="navbar__container--box2--ul--login-button" target="_blank">Login</a></li>
+                    <li class="navbar-display-hidden"> <a href="/index.html"
+                            class="navbar__container--box2--ul--login-button" target="_blank">Signup</a></li>
+                    <li id="navbar-bar-icon"><i class="fa-solid fa-bars"></i></li>
+                </ul>
+            </div>
+        </div>
+        <div class="navbar-menu-list"></div>
+    </div>
+
+
+    <form action="/appointmentForm" method="post">
+        <div class="container">
+            <h1>Patient Appointment Form</h1>
+            <div class="section">
+                <h2>Appointment Details</h2>
+                    <div class="form-group">
+                        <label for="specialty">Select Specialty:</label>
+                        <select id="specialty" name="specialty">
+                            <option value="cardiology">Cardiology</option>
+                            <option value="dermatology">Dermatology</option>
+                            <option value="orthopedics">Orthopedics</option>
+                            <option value="neurology">Neurology</option>
+                            <option value="gastroenterology">Gastroenterology</option>
+                            <option value="oncology">Oncology</option>
+                            <option value="ophthalmology">Ophthalmology</option>
+                            <option value="urology">Urology</option>
+                            <option value="psychiatry">Psychiatry</option>
+                            <option value="pediatrics">Pediatrics</option>
+                            <option value="endocrinology">Endocrinology</option>
+                            <option value="pulmonology">Pulmonology</option>
+                            <option value="rheumatology">Rheumatology</option>
+                            <option value="gynecology">Gynecology</option>
+                            <option value="hematology">Hematology</option>
+                            <option value="nephrology">Nephrology</option>
+                            <option value="dermatopathology">Dermatopathology</option>
+                            <option value="geriatrics">Geriatrics</option>
+                            <option value="anesthesiology">Anesthesiology</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date">Select Date:</label>
+                        <input type="date" id="date" name="date">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="slot">Select Slot:</label>
+                        <select id="slot" name="slot">
+                            <option value="08:00 AM to 10:00 AM">08:00 AM to 10:00 AM</option>
+                            <option value="10:00 AM to 12:00 PM">10:00 AM to 12:00 PM</option>
+                            <option value="01:00 PM to 04:00 PM">01:00 PM to 04:00 PM</option>
+                            <option value="06:00 PM to 08:00 PM">06:00 PM to 08:00 PM</option>
+                            <!-- Add more options as needed -->
+                        </select>
+                    </div>
+            </div>
+
+            <!-- Patient Details Section -->
+            <div class="section">
+                <h2>Patient Details</h2>
+                    <div class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="gender">Gender:</label>
+                        <select id="gender" name="gender">
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="age">Age:</label>
+                        <input type="number" id="age" name="age" min="0">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number:</label>
+                        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email">
+                    </div>
+
+                    <input type="hidden" name="hospital_name" value="">
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Submit">
+            </div>
+        </div>
+    </form>
+
+</body>
+
+</html>

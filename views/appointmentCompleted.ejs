@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+    <style>
+        .container {
+            text-align: center;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .h1 {
+            color: #333;
+        }
+
+        .p {
+            color: #666;
+        }
+        a{
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="navbar">
+        <div class="navbar__container">
+            <div class="navbar__container--box1">
+                <div class="navbar__container--box1-brand-name">
+                    <a href="/usersHomePage"><p>EASEMED</p></a>
+                </div>
+            </div>
+            <div class="navbar__container--box2">
+                <ul class="navbar__container--box2--ul navbar-hidden">
+                    <li class="navbar-display-hidden"> <a href="/userAppointments">My Appointments</a></li>
+                    <li class="navbar-display-hidden"> <a href="/home.html" target="_blank">Connect us</a></li>
+                    <li class="navbar-display-hidden"> <a href="/login.html"
+                            class="navbar__container--box2--ul--login-button" target="_blank">Login</a></li>
+                    <li class="navbar-display-hidden"> <a href="/index.html"
+                            class="navbar__container--box2--ul--login-button" target="_blank">Signup</a></li>
+                    <li id="navbar-bar-icon"><i class="fa-solid fa-bars"></i></li>
+                </ul>
+            </div>
+        </div>
+        <div class="navbar-menu-list"></div>
+    </div>
+
+    <div class="container">
+        <h1 class="h1">Your Appointment Has Been Completed</h1>
+        <!-- You can add more content here -->
+        <p class="p">Thank you for choosing our services.</p>
+    </div>
+
+</body>
+
+</html>

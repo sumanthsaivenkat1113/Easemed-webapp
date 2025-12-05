@@ -1,0 +1,45 @@
+:root {
+    --white:#eeeeee;
+    --black:#222831;
+    --gray:#393E46;
+    --blue:#00ADB5;
+}
+.input-box-2 {
+    width: 866px;
+}
+
+.add-doctor {
+    margin-top: 3%;
+    margin-left: 5%;
+}
+
+.save-btn{
+    background-color: var(--black);
+    color: var(--blue);
+    font-size: 1.75rem;
+    text-decoration: none;
+    padding: 10px 402px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.add-doctor-btn {
+    background-color: var(--black);
+    color: var(--blue);
+    font-size: 1.75rem;
+    text-decoration: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 875px;
+    height: 53px;
+}
+
+.cancel-btn {
+    margin-left: 5%;
+    margin-right: 20%;
+}
+
+.next-btn {
+    position: relative;
+    left: 351px;
+}

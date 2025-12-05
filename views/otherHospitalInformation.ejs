@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/hospitalSignup.css">
+    <link rel="stylesheet" href="/otherHospitalInformation.css">
+    <style>
+        input {
+            padding: 10px;
+        }
+    </style>
+</head>
+
+
+<body>
+    <!-- navbar -->
+    <div class="navbar">
+        <div class="navbar__container">
+            <div class="navbar__container--box1">
+                <div class="navbar__container--box1-brand-name">
+                    <p>EASEMED</p>
+                </div>
+            </div>
+            <div class="navbar__container--box2">
+                <ul class="navbar__container--box2--ul navbar-hidden">
+                    <li class="navbar-display-hidden"> <a href="#">My Appointments</a></li>
+                    <li class="navbar-display-hidden"> <a href="/home.html" target="_blank">Connect us</a></li>
+                    <li class="navbar-display-hidden"> <a href="/login.html"
+                            class="navbar__container--box2--ul--login-button" target="_blank">Login</a></li>
+                    <li class="navbar-display-hidden"> <a href="/index.html"
+                            class="navbar__container--box2--ul--login-button" target="_blank">Signup</a></li>
+                    <li id="navbar-bar-icon"><i class="fa-solid fa-bars"></i></li>
+                </ul>
+            </div>
+        </div>
+        <div class="navbar-menu-list"></div>
+    </div>
+
+    <!-- other Hospital information section -->
+    <div class="other-hospital-information">
+        <div class="other-hospital-information-background">
+            <div class="other-hospital-information--heading">Hospital Other Information</div>
+            <div class="other-hospital-information--form">
+                <form action="/otherHospitalInformation" method="post">
+                    <div class="other-hospital-information--add-images">
+                        <div class="other-hospital-information--add-images-heading">ADD IMAGES</div>
+                        <div class="other-hospital-information--add-images-input">
+                            <div class="other-hospital-information--add-images-input-box">
+                                <label for="image-url">Image URL</label> <br>
+                                <div
+                                    class="other-hospital-information--add-images-input-box__display-flex add-image-container">
+                                    <input type="text" name="image_url" id="image-url"
+                                        placeholder="Enter the Hospital Image URL" class="form-image-url">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="other-hospital-information--form__Book-your-appointment">
+                        <div
+                            class="other-hospital-information--form__Book-your-appointment--heading other-hospital-information--add-images-heading">
+                            Book Your Appointment</div>
+                        <label for="image-url--book-appointment">Image URL</label> <br>
+                        <div class="other-hospital-information--add-images-input-box__display-flex add-image-container">
+                            <input type="text" name="image_url_2" id="image-url--book-appointment"
+                                placeholder="Enter the Hospital Image URL" class="form-image-url">
+                        </div>
+
+                        <div
+                            class="hospital-information__container--form-box2 other-hospital-information--form__Book-your-appointment--blog">
+                            <label for="address">Blog Content</label> <br>
+                            <textarea name="blog_content" id="address" cols="170" rows="10"
+                                class="form-address-input form-blog-content"
+                                placeholder="Enter The Blog Content"></textarea>
+                        </div>
+                    </div>
+
+                    <div class="other-hospital-information--form__Blog-section">
+                        <div
+                            class="other-hospital-information--form__Blog-section--heading other-hospital-information--add-images-heading">
+                            Blog Section</div>
+                        <label for="form--Blog-section">Title</label> <br>
+                        <div class="other-hospital-information--add-images-input-box__display-flex add-image-container">
+                            <input type="text" name="blog_title" id="form--Blog-section"
+                                placeholder="Enter the Blog Title" class="form-image-url">
+                        </div>
+
+                        <div class="other-hospital-information--form__Blog-section--img-section">
+                            <label for="form--Blog-section-img-url">Image URL</label> <br>
+                            <div
+                                class="other-hospital-information--add-images-input-box__display-flex add-image-container">
+                                <input type="text" name="image_url_3" id="form--Blog-section-img-url"
+                                    placeholder="Enter the Hospital URL" class="form-image-url">
+                            </div>
+                        </div>
+                        <div
+                            class="hospital-information__container--form-box2 other-hospital-information--form__Book-your-appointment--blog">
+                            <label for="Blog-section-blog">Blog Content</label> <br>
+                            <textarea name="blog_contnet_2" id="Blog-section-blog" cols="170" rows="10"
+                                class="form-address-input form-blog-content"
+                                placeholder="Enter The Blog Content"></textarea>
+                        </div>
+                    </div>
+                    <button type="submit" class="form-submit-btn">Submit</button>
+            </div>
+            </form>
+        </div>
+    </div>
+    <script src="/otherHospitalInformation.js"></script>
+</body>
+
+</html>

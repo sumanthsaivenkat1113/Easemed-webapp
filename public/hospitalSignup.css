@@ -1,0 +1,175 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+:root {
+    --white:#eeeeee;
+    --black:#222831;
+    --gray:#393E46;
+    --blue:#00ADB5;
+}
+
+/* navbar */
+body {
+    background-color: #EEF4FD
+}
+
+.navbar__container {
+    display: flex;
+    justify-content: space-between;
+    height: 75px;
+    background-color: #00ADB5;
+    align-items: center;
+}
+
+.navbar__container--box2--ul {
+    display: flex;
+    margin-right: 40px;
+}
+
+.navbar__container--box2--ul li {
+    list-style: none;
+    margin: 0 10px;
+}
+
+.navbar__container--box2--ul li a {
+    text-decoration: none;
+    color: #EEEEEE;
+    margin: 0 7px;
+
+}
+
+.navbar__container--box1-brand-name p {
+    font-size: 2rem;
+    color: #EEEEEE;
+    margin-left: 25px;
+    font-weight: 800;
+}
+
+
+.navbar__container--box2--ul--login-button {
+    border: 1px solid #000;
+    padding: 5px 15px;
+    border-radius: 5px;
+    background-color: #222831;
+    color: #EEEEEE;
+}
+
+/* Hospital information section */
+
+.hospital-information__container {
+    height: 730px;
+    background-color: #fff;
+  
+}
+
+.hospital-information__container--heading {
+    text-align: center;
+   margin-top: 1%;
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: var(--blue);
+}
+
+.hospital-information__container--form-box1 {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.hospital-information__container--form-box {
+    display: flex;
+    flex-direction: column;
+    margin-left: 5%;
+}
+
+.hospital-information__container--form {
+    display: flex;
+    justify-content: center;
+}
+
+.hospital-information__container--form-box1-1 {
+    margin-right: 15%;
+}
+.hospital-information__container--form-box1-2 {
+    margin-left: 15%;
+}
+.hospital-information__container--form-box1 {
+    margin-top: 3%;
+}
+.hospital-information__container--form-box2 {
+    margin-top: 3%;
+}
+
+.form--input-box {
+    margin-top: 7px;
+    padding: 8px;
+    margin-bottom: 12px;
+    width: 300px;
+    border-radius: 7px;
+    border: 0.15px solid #d0d0d0;
+}
+
+.form--text {
+    font-size: 1.5rem;
+}
+
+::placeholder {
+    padding-left: 7px;
+}
+
+.form-box-spacing {
+    margin: 7px 0;
+}
+
+.hospital-information__container--form-box2 {
+    margin-left: -1px;
+    margin-top: 1%;
+}
+
+#address {
+    margin-top: 7px;
+    border-radius: 7px;
+    border: 0.15px solid #d0d0d0;
+    padding: 10px;
+}
+#address::placeholder{
+    padding-top: 10px;
+}
+
+.hospital-information__container--form-Save-btn {
+    background-color: var(--black);
+    color: var(--blue);
+    font-size: 1.75rem;
+    text-decoration: none;
+    padding: 10px 7px;
+    width: 930px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.sav-btn {
+    margin-top: 2%;
+    margin-left: 5%;
+}
+
+.hospital-information__container--form-btns {
+    margin-top: 4%;
+}
+
+.form-btn{
+    background-color: var(--blue);
+    color: var(--white);
+    font-size: 1.5rem;
+    text-decoration: none;
+    padding: 10px 428px;
+    border-radius: 4px;
+}
+
+.hospital-information__container--form-cancel {
+    margin-right: 24%;
+    margin-left: 5%;
+}
+.hospital-information__container--form-next {
+    margin-left: 32.5%;
+}

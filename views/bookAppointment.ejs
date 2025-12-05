@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+    <style>
+        .heading {
+            font-size: 2.25rem;
+            font-weight: 700;
+            text-align: center;
+            margin-top: 1.25%;
+            margin-bottom: 1.25%;
+        }
+
+        .hospital-image {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+        }
+
+        .book-your-appointment-heading {
+            margin-top: 1.25%;
+            margin-bottom: 1.25%;
+        }
+
+        .book-your-appointment-heading h1,
+        .other-blog-content-heading {
+            font-size: 2.25rem;
+            font-weight: 700;
+            text-align: center;
+            margin-top: 1.25%;
+            margin-bottom: 1.25%;
+        }
+
+        .book-your-appointment,
+        .other-blog-content {
+            display: flex;
+            margin-right: 15%;
+            margin-left: 15%;
+            margin-bottom: 1.5%;
+        }
+
+        .book-your-appointment--img img,
+        .other-blog-content--img img {
+            width: 250px;
+            height: 165.65px;
+        }
+
+        .book-your-appointment--content button {
+            border-radius: 5px;
+            font-size: 1.25rem;
+            height: 50px;
+            width: 100%;
+            color: #00ADB5;
+            background-color: #222831;
+            text-decoration: none;
+            cursor: pointer;
+            margin-top: 1.5%;
+        }
+
+        .book-your-appointment--content {
+            margin-left: 1.5%;
+        }
+
+        .other-blog-content p {
+            margin-right: 1.5%;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="navbar">
+        <div class="navbar__container">
+            <div class="navbar__container--box1">
+                <div class="navbar__container--box1-brand-name">
+                    <p>EASEMED</p>
+                </div>
+            </div>
+            <div class="navbar__container--box2">
+                <ul class="navbar__container--box2--ul navbar-hidden">
+                    <li class="navbar-display-hidden"> <a href="#">My Appointments</a></li>
+                    <li class="navbar-display-hidden"> <a href="/home.html" target="_blank">Connect us</a></li>
+                    <li class="navbar-display-hidden"> <a href="/login.html"
+                            class="navbar__container--box2--ul--login-button" target="_blank">Login</a></li>
+                    <li class="navbar-display-hidden"> <a href="/index.html"
+                            class="navbar__container--box2--ul--login-button" target="_blank">Signup</a></li>
+                    <li id="navbar-bar-icon"><i class="fa-solid fa-bars"></i></li>
+                </ul>
+            </div>
+        </div>
+        <div class="navbar-menu-list"></div>
+    </div>
+
+
+    <h1 class="heading">
+        <%= hospitalName %>
+    </h1>
+    <img src="<%= image_url %>" alt="" class="hospital-image">
+
+    <form action="/bookAppointment" method="post">
+        <% data.forEach((entry,index)=> { %>
+            <div class="book-your-appointment-heading">
+                <h1>Book Your Appointment</h1>
+            </div>
+            <div class="book-your-appointment">
+                <div class="book-your-appointment--img">
+                    <img src="<%= entry.image_url_2 %>" alt="">
+                </div>
+                <div class="book-your-appointment--content">
+                    <p>
+                        <%= entry.blog_content_1 %>
+                    </p>
+                    <button type="submit">book Appointment</button>
+                </div>
+            </div>
+
+
+
+            <div class="other-blog-content-heading"><%= entry.title %></div>
+            <div class="other-blog-content">
+                <div class="other-blog-content--content">
+                    <p>
+                        <%= entry.blog_content_1 %>
+                    </p>
+                    <br>
+                    <p>
+                        Our Number
+                        +1 (234) 567 890 00
+                    </p>
+                </div>
+                <div class="other-blog-content--img">
+                    <img src="<%= entry.image_url_3 %>" alt="">
+                </div>
+            </div>
+            <% }) %>
+                <input type="hidden" id="selectedIndex" name="selected_index">
+    </form>
+
+</body>
+
+</html>

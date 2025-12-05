@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!-- navbar -->
+    <div class="navbar">
+        <div class="navbar__container">
+            <div class="navbar__container--box1">
+                <div class="navbar__container--box1-brand-name">
+                    <p>EASEMED</p>
+                </div>
+            </div>
+            <div class="navbar__container--box2">
+                <ul class="navbar__container--box2--ul navbar-hidden">
+                    <li> <a href="#">My Appointments</a></li>
+                    <li> <a href="/home.html" target="_blank">Connect us</a></li>
+                    <li> <a href="userLogin" class="navbar__container--box2--ul--login-button">Login</a></li>
+                    <li> <a href="/" class="navbar__container--box2--ul--login-button">Signup</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="navbar-menu-list"></div>
+    </div>
+    <!-- singup section -->
+    <div class="signup">
+        <div class="signup__container">
+            <div class="signup__container--box1">
+                <div class="signup__container--box1--box1 space--margin-form-01">
+                    <div class="signup__container--box1--box1-h1">Welcome</div>
+                    <div class="signup__container--box1--box2-tag-line"> please enter you details</div>
+                </div>
+                <div class="signup__container--box1--box2 space--margin-form-01">
+                    <div class="signup__container--box1--box2--form">
+                        <form action="/userLogin" method="post">
+                    
+                            <div class="form--email form--box-spacing">
+                                <label for="email" class="form--text">Email</label> <br>
+                                <input type="text" name="email" id="email" placeholder="enter your Email"
+                                    class="form--input-box"> <br>
+                            </div>
+                            <div class="form--pswd form--box-spacing">
+                                <label for="pswd" class="form--text">Password</label> <br>
+                                <input type="password" name="password" id="pswd" placeholder="enter your Password"
+                                    class="form--input-box"> <br>
+                            </div>
+                
+                            <div class="form--signup-btn form--box-spacing">
+                                <input type="submit" value="Login" id="form--signup-button">
+                            </div>
+                            <p class="form--p-login-link">Don't have account yet? <a href="/">SIGN UP for free</a> </p>
+                        </form>
+                    </div>
+                    <div class="signup__container--box1--box2--login-link"></div>
+                </div>
+            </div>
+            <div class="signup__container--box2">
+                <img src="images/online-marketing-hIgeoQjS_iE-unsplash.jpg" alt="">
+            </div>
+        </div>
+    </div>
+    <script src="/app.js"></script>
+</body>
+
+</html>

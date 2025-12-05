@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+    <style>
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .details-list {
+            background-color: #fff;
+            padding: 20px;
+            margin: 10px 0;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .details-list li {
+            list-style: none;
+            padding: 2.5px 1.5px;
+        }
+
+        .bold {
+            font-weight: 800;
+        }
+        h1 {
+            margin: 15px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <div class="navbar__container">
+            <div class="navbar__container--box1">
+                <div class="navbar__container--box1-brand-name">
+                    <p>EASEMED</p>
+                </div>
+            </div>
+            <div class="navbar__container--box2">
+                <ul class="navbar__container--box2--ul navbar-hidden">
+                    <li class="navbar-display-hidden"> <a href="/hospitalsAppointments">My Appointments</a></li>
+                    <li class="navbar-display-hidden"> <a href="/connectUs"
+                            class="navbar__container--box2--ul--login-button">Logout</a></li>
+                    <li id="navbar-bar-icon"><i class="fa-solid fa-bars"></i></li>
+                </ul>
+            </div>
+        </div>
+        <div class="navbar-menu-list"></div>
+    </div>
+
+    <div class="body">
+        <div class="container">
+            <h1>Appointment Details</h1>
+            <% data.forEach((entry,index)=> { %>
+                <ul class="details-list">
+                    <li><span class="bold">Specialty:</span>
+                        <%= entry.specialty %>
+                    </li>
+                    <li><span class="bold">Appointment Date:</span>
+                        <%= entry.appointment_date %>
+                    </li>
+                    <li><span class="bold">Appointment Slot:</span>
+                        <%= entry.appointment_slot %>
+                    </li>
+                    <li><span class="bold">Patient Name:</span>
+                        <%= entry.patient_name %>
+                    </li>
+                    <li><span class="bold">Phone Number:</span>
+                        <%= entry.phone_number %>
+                    </li>
+                    <li><span class="bold">Email:</span>
+                        <%= entry.email %>
+                    </li>
+                </ul>
+                <% }) %>
+        </div>
+    </div>
+
+</body>
+
+</html>

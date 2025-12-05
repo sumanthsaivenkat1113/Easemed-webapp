@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/hospitalSignup.css">
+</head>
+
+<body>
+    <!-- navbar -->
+    <div class="navbar">
+        <div class="navbar__container">
+            <div class="navbar__container--box1">
+                <div class="navbar__container--box1-brand-name">
+                    <p>EASEMED</p>
+                </div>
+            </div>
+            <div class="navbar__container--box2">
+                <ul class="navbar__container--box2--ul navbar-hidden">
+                    <li class="navbar-display-hidden"> <a href="#">My Appointments</a></li>
+                    <li class="navbar-display-hidden"> <a href="/home.html" target="_blank">Connect us</a></li>
+                    <li class="navbar-display-hidden"> <a href="/login.html"
+                            class="navbar__container--box2--ul--login-button" target="_blank">Login</a></li>
+                    <li class="navbar-display-hidden"> <a href="/index.html"
+                            class="navbar__container--box2--ul--login-button" target="_blank">Signup</a></li>
+                    <li id="navbar-bar-icon"><i class="fa-solid fa-bars"></i></li>
+                </ul>
+            </div>
+        </div>
+        <div class="navbar-menu-list"></div>
+    </div>
+
+    <!-- Hospital information section -->
+    <div class="hospital-information">
+        <div class="hospital-information__container">
+            <div class="hospital-information__container--heading">Hospital information</div>
+            <div class="hospital-information__container--form">
+                <form action="/hospitalsSignup" method="post">
+                    <div class="hospital-information__container--form-box">
+                        <div class="hospital-information__container--form-box1">
+                            <div class="hospital-information__container--form-box1-1">
+                                <div class="form-box-spacing">
+                                    <label for="name" class="form--text">Name</label>
+                                    <input type="text" name="name" id="name" placeholder="Enter the Hospital Name"
+                                        class="form--input-box"> <br>
+                                </div>
+                                <div class="form-box-spacing">
+                                    <label for="city" class="form--text">city</label>
+                                    <input type="text" name="city" id="city" placeholder="Enter the City Name"
+                                        class="form--input-box"> <br>
+                                </div>
+                                <div class="form-box-spacing">
+                                    <label for="Email" class="form--text">Email</label>
+                                    <input type="text" name="Email" id="Email" placeholder="Enter the Email Name"
+                                        class="form--input-box"> <br>
+                                </div>
+                                <div class="form-box-spacing">
+                                    <label for="password" class="form--text">Password</label>
+                                    <input type="password" name="password" id="password" placeholder="Enter the password"
+                                        class="form--input-box"> <br>
+                                </div>
+                            </div>
+                            <div class="hospital-information__container--form-box1-2">
+                                <div class="form-box-spacing">
+                                    <label for="State" class="form--text">State</label>
+                                    <input type="text" name="State" id="State" placeholder="Enter the State Name"
+                                        class="form--input-box"> <br>
+                                </div>
+                                <div class="form-box-spacing">
+                                    <label for="Rating" class="form--text">Rating</label>
+                                    <input type="text" name="Rating" id="Rating" placeholder="Enter the Hospital Rating"
+                                        class="form--input-box">
+                                    <br>
+                                </div>
+                                <div class="form-box-spacing">
+                                    <label for="ImageUrl" class="form--text">Image URL</label>
+                                    <input type="text" name="ImageUrl" id="ImageUrl"
+                                        placeholder="Enter the Hospital Image URL" class="form--input-box"> <br>
+                                </div>
+                                <div class="form-box-spacing">
+                                    <label for="c-password" class="form--text">Confirm password</label>
+                                    <input type="password" name="c_password" id="c-password" placeholder="Enter the password"
+                                        class="form--input-box"> <br>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hospital-information__container--form-box2">
+                            <label for="address" class="form--text">Address</label> <br>
+                            <textarea name="Address" id="address" cols="137" rows="5" class="form-address-input"
+                                placeholder="Enter The Hospital Address"></textarea>
+                        </div>
+                    </div>
+                    <div class="sav-btn">
+                        <input type="submit" value="Submit" class="hospital-information__container--form-Save-btn">
+                    </div>
+                    <div class="hospital-information__container--form-btns">
+                        <a href="connectUs" class="hospital-information__container--form-cancel form-btn">Cancel</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+</body>
+
+</html>

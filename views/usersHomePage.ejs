@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        .hospital_container {
+            margin-top: 2.5%;
+            margin-right: 10%;
+            margin-left: 10%;
+            display: flex;
+            background-color: #fff;
+        }
+
+        .hospital_container--img img {
+            margin-bottom: 3.5%;
+            margin-left: 3.5%;
+            margin-top: 3.5%;
+            width: 250px;
+            height: 165.65px;
+        }
+
+        .hospital_container--content-heading {
+            font-weight: 700;
+            font-size: 1.5rem;
+            margin-top: 1.5%;
+            margin-left: 3.5%;
+            margin-bottom: 1.5%;
+        }
+
+        .hospital_container--content-address {
+            margin-left: 3.5%;
+            margin-bottom: 1.5%;
+        }
+
+        .hospital_container--content-btn {
+            margin-left: 3.5%;
+        }
+
+        .hospital_container--content-btn {
+            border-radius: 5px;
+            font-size: 1.25rem;
+            padding: 8px 43px;
+            color: #00ADB5;
+            background-color: #222831;
+            text-decoration: none;
+            cursor: pointer;
+            width: 96%;
+        }
+
+        .heading {
+            text-align: center;
+            margin-top: 1.5%;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- navbar -->
+    <div class="navbar">
+        <div class="navbar__container">
+            <div class="navbar__container--box1">
+                <div class="navbar__container--box1-brand-name">
+                    <p>EASEMED</p>
+                </div>
+            </div>
+            <div class="navbar__container--box2">
+                <ul class="navbar__container--box2--ul navbar-hidden">
+                    <li class="navbar-display-hidden"> <a href="userAppointments">My Appointments</a></li>
+                    <li class="navbar-display-hidden"> <a href="connectUs" target="_blank">Connect us</a></li>
+                    <li class="navbar-display-hidden"> <a href="userLogin"
+                            class="navbar__container--box2--ul--login-button" target="_blank">Login</a></li>
+                    <li class="navbar-display-hidden"> <a href="/" class="navbar__container--box2--ul--login-button"
+                            target="_blank">Signup</a></li>
+                    <li id="navbar-bar-icon"><i class="fa-solid fa-bars"></i></li>
+                </ul>
+            </div>
+        </div>
+        <div class="navbar-menu-list"></div>
+    </div>
+
+
+    <form action="/usersHomePage" method="post">
+        <% data.forEach((entry,index)=> { %>
+            <div class="hospital_container">
+                <div class="hospital_container--img">
+                    <img src="<%= entry.image_url %>"
+                        alt="">
+                </div>
+                <div class="hospital_container--content">
+                    <div class="hospital_container--content-heading"> <%= entry.hospitalName %> </div>
+                    <div class="hospital_container--content-address">
+                        <p> <b>Address :</b> <%= entry.address %> </p>
+                    </div>
+                    <input type="hidden" name="clicked_hospital_id" id="" value="<%= entry.id %>">
+                    <button type="submit" class="hospital_container--content-btn" onclick="handleButtonClick(<%= index %>)">book Appointment</button>
+                </div>
+            </div>
+            <% }) %>
+                <input type="hidden" id="selectedIndex" name="selected_index">
+    </form>
+
+    <script>
+        function handleButtonClick(index) {
+            console.log("Clicked index:", index);
+            document.getElementById('selectedIndex').value = index;
+            document.getElementById('farmersForm').submit();
+        }
+    </script>
+</body>
+
+</html>
